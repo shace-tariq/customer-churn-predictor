@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Churn Predictor</title>
+</head>
+<body>
+
+    <h2>Customer Churn Prediction System</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br><br>
+        <button type="submit">Upload & Predict</button>
+    </form>
+
+    {% if tables %}
+        <h3>Prediction Preview</h3>
+        {{ tables[0]|safe }}
+
+        <br><br>
+        <a href="/static/result.csv">Download Full Results</a>
+    {% endif %}
+
+</body>
+</html>
